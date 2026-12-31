@@ -3,10 +3,12 @@ import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 import io.cucumber.testng.CucumberOptions.SnippetType;
 @CucumberOptions(
-		features= {"src/test/java/Features/login.feature"},
-		dryRun=!true,
-		glue="stepdefinition",
-		snippets=SnippetType.CAMELCASE
+		features= {"src/test/java/Feature/login.feature"},
+		dryRun=false,
+		glue="Stepdefinition",
+		snippets=SnippetType.CAMELCASE,
+		monochrome=true
 		)
 public class runner extends AbstractTestNGCucumberTests {
+
 }
