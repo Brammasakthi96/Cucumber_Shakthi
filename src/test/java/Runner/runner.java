@@ -1,16 +1,12 @@
 package Runner;
-
-
-import io.cucumber.testng.CucumberOptions.SnippetType;
 import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
-
+import io.cucumber.testng.CucumberOptions.SnippetType;
 @CucumberOptions(
-		features= {"src/test/java/Feature/Login.feature"},
+		features= {"src/test/java/Features/login.feature"},
 		dryRun=!true,
-		glue="Stepdefinition",
+		glue="stepdefinition",
 		snippets=SnippetType.CAMELCASE
 		)
 public class runner extends AbstractTestNGCucumberTests {
-
 }
